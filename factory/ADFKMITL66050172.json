@@ -1,0 +1,16 @@
+{
+	"name": "ADFKMITL66050172",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "japaneast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "5a53d155-165e-4a6a-8f40-e2de16995a3c",
+		"tenantId": "fd206715-7509-4ae5-9b96-76bb97886a84"
+	}
+}

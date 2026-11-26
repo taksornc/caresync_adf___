@@ -1,0 +1,12 @@
+{
+	"name": "AS_ADLS",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://66050172dls.dfs.core.windows.net/",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEQ1RUFFODFELUY5QkEtNDBGRS05NUE2LTU0RUQyOEIzRUZCQV9hN2FiZTczYi02OTgwLTQ1NWUtYWQwMS01MzlkODc2ZTk4NDEiDQp9"
+		}
+	}
+}
