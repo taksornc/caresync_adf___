@@ -1,0 +1,16 @@
+{
+	"name": "ds_postgres_table",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_postgres_caresync",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": [],
+		"typeProperties": {
+			"schema": "public",
+			"table": "patients"
+		}
+	}
+}
