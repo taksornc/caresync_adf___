@@ -16,7 +16,7 @@
 				},
 				"secretName": "postgres-password"
 			},
-			"sslMode": 3,
+			"sslMode": 5,
 			"authenticationType": "Basic"
 		}
 	},
