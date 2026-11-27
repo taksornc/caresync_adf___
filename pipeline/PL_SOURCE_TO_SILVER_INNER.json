@@ -42,7 +42,7 @@
 				"typeProperties": {
 					"variableName": "start_time",
 					"value": {
-						"value": "@formatDateTime(utcNow(),'yyyy-MM-ddTHH:mm:ss')",
+						"value": "@formatDateTime(utcNow(),'yyyy-MM-dd_HH-mm-ss')",
 						"type": "Expression"
 					}
 				}
@@ -75,6 +75,10 @@
 				"typeProperties": {
 					"source": {
 						"type": "PostgreSqlV2Source",
+						"query": {
+							"value": "select * from public.@{activity('Read Table Details').output.firstRow.source_table_name}",
+							"type": "Expression"
+						},
 						"queryTimeout": "02:00:00"
 					},
 					"sink": {
