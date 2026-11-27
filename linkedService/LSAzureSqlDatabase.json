@@ -9,7 +9,7 @@
 			"encrypt": "mandatory",
 			"trustServerCertificate": false,
 			"authenticationType": "SQL",
-			"userName": "databeli",
+			"userName": "sqladmin",
 			"password": {
 				"type": "AzureKeyVaultSecret",
 				"store": {
